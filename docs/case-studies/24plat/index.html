@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>24plat | Booking and Venue Operations</title>
+<meta name="description" content="A software case study by Ramin Zalizadeh: availability, booking, reception and café operations.">
+<style>
+:root{color:#172834;background:#f4f3ed;font:17px/1.53 system-ui,sans-serif;--ink:#172834;--sub:#435963;--green:#096059;--line:#c8d7ce}
+*{box-sizing:border-box}body{margin:0}main{width:min(1060px,100% - 34px);margin:28px auto 50px}nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin-bottom:22px}a{color:var(--green);text-underline-offset:.2em}a:focus-visible{outline:2px solid var(--green);outline-offset:3px}.sheet{background:#fff;border:1px solid var(--line);border-radius:20px;margin-bottom:22px;padding:clamp(20px,4.5vw,50px)}.kicker{color:var(--green);font-size:.77rem;letter-spacing:.115em;text-transform:uppercase;font-weight:800;margin:0 0 8px}h1{font-size:clamp(2.35rem,6vw,4.1rem);line-height:1.04;letter-spacing:-.05em;margin:0 0 18px;max-width:16ch}h2{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.1;margin:0 0 10px;letter-spacing:-.035em}h3{font-size:1.03rem;margin:0 0 5px}p{margin:0 0 .75em;max-width:78ch}.lead{font-size:1.11rem;color:var(--sub)}.rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:17px 0}.rail>div{background:#eff6f1;border-radius:11px;padding:12px}.rail p{font-size:.91rem;margin:0;color:var(--sub)}figure{margin:17px 0 0}img{display:block;width:100%;height:auto;border-radius:9px;border:1px solid var(--line)}figcaption{font-size:.83rem;color:var(--sub);margin-top:7px}.split{display:grid;grid-template-columns:1.4fr .6fr;gap:24px;align-items:start}.split figure{margin-top:0}.split img{max-width:295px;margin:auto}.checks{margin:.4em 0 1.15em;padding-left:1.2em}.checks li{margin:.4em 0}.scope{font-size:.91rem;border-left:3px solid var(--green);padding:.6em .8em;background:#eff6f1}footer{font-size:.83rem;color:var(--sub)}@media(max-width:640px){.rail,.split{grid-template-columns:1fr}}
+@page{size:A4;margin:13mm}@media print{:root{background:#fff;font-size:12px}body{margin:0}main{width:auto;margin:0}nav,footer{display:none}.sheet{break-after:page;margin:0;border:0;border-radius:0;padding:2mm 0 0}.sheet:last-of-type{break-after:auto}.sheet h1{font-size:48px}.sheet h2{font-size:30px}.sheet img{max-height:122mm;object-fit:contain;object-position:top;width:100%;height:auto}.split img{max-height:147mm}.rail{margin:12px 0}.sheet figure{margin-top:12px}.sheet{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+<main>
+<nav aria-label="Catalog"><a href="../#booking">All software case studies</a><a href="24plat-Catalog-EN.pdf">Download English catalog (PDF)</a></nav>
+<section class="sheet">
+<p class="kicker">24plat Platform / Product case study / v0.7.0</p>
+<h1>Booking and venue operations in one platform</h1>
+<p class="lead">24plat connects the guest's choice of space with the team's reception workflow. It supports self-service booking for configured slots, as well as visit and event inquiries when a request needs staff review.</p>
+<div class="rail"><div><h3>Guests</h3><p>Browse spaces, check availability and follow submitted requests.</p></div><div><h3>Reception</h3><p>Review inquiries, manage calendar blocks and handle café requests.</p></div><div><h3>Operations</h3><p>Keep reservations, support tickets and customer notices in the same workflow.</p></div></div>
+<figure><img alt="Original 24plat home page showing the entry point to browse spaces and reserve" src="24plat-home.jpg"><figcaption>01 / Guest entry point. Original Persian, right-to-left interface running locally; this catalog explains the flow in English.</figcaption></figure>
+</section>
+<section class="sheet">
+<p class="kicker">02 / Booking and handover</p>
+<h2>From available times to a reservation</h2>
+<p class="lead">Guests can choose a date, filter for availability and see the earliest slot and lowest displayed price when available. If a day is full, an eligible space can offer the next available day within the configured lookup window.</p>
+<div class="rail"><div><h3>Choose a route</h3><p>Reserve a time slot, request an office visit or ask for an event quote.</p></div><div><h3>Resume after sign-in</h3><p>Supported inquiry forms keep a same-tab draft. The guest reviews and submits it after signing in.</p></div><div><h3>Plan the arrival</h3><p>Confirmed reservations provide arrival guidance and an exportable calendar event.</p></div></div>
+<figure><img alt="24plat reservation page showing modes, date choices and space card" src="24plat-booking.jpg"><figcaption>02 / Availability and query options from the running app. Sample inventory and pricing are for demonstration.</figcaption></figure>
+</section>
+<section class="sheet">
+<p class="kicker">03 / Operations and delivery</p>
+<div class="split"><div><h2>Make front-desk follow-up visible</h2>
+<p class="lead">The café adds table requests and pickup orders alongside workspace booking, with a customer-facing status trail.</p>
+<ul class="checks"><li><strong>Café:</strong> customers can request a table or place a pickup order; staff review and advance its status. Relevant notices open the matching request.</li><li><strong>Reception:</strong> use the staff calendar, review what requires a response, and block unavailable times.</li><li><strong>Support:</strong> customer and staff tickets support retries designed to avoid duplicate entries.</li></ul>
+<h3>Technical foundation</h3><p>Next.js and React, TypeScript, NestJS and PostgreSQL. GitHub Actions verified the build and exercised the API and browser against a disposable database.</p>
+<p class="scope"><strong>Demo scope:</strong> local test database and payment sandbox. No real payments, SMS messages, customer accounts or private source code are included in this catalog. Live rollout depends on confirmed operating policy and integrations.</p>
+<p><strong>Ramin Zalizadeh</strong> · <a href="https://github.com/ramincsy">GitHub profile</a></p></div>
+<figure><img alt="Original responsive café page showing the table request and pickup paths" src="24plat-cafe-mobile.jpg"><figcaption>03 / Café entry point on mobile.</figcaption></figure></div>
+</section>
+<footer>24plat Platform / English catalog / v0.7.0</footer>
+</main></html>
