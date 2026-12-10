@@ -13,6 +13,7 @@ Public **showcase** repos (no private source code). Prefer the **live catalog** 
 
 | Product | Live demo (Pages) | Repo | Site |
 |---------|-------------------|------|------|
+| **24plat Platform** — venue bookings / reception / café | [Open English catalog](https://ramincsy.github.io/ramioo-showcase/case-studies/24plat/) | Private source | [Download PDF](https://ramincsy.github.io/ramioo-showcase/case-studies/24plat/24plat-Catalog-EN.pdf) |
 | **Atlas** — DCIM / IPAM / NMS | [Open catalog](https://ramincsy.github.io/atlas-showcase/) | [atlas-showcase](https://github.com/ramincsy/atlas-showcase) | [network twin](https://www.ramioo.com/projects/network-twin) |
 | **Taradod Nexus** — access control / biometrics / Rahkaran | [Open catalog](https://ramincsy.github.io/taradod-nexus-showcase/) | [taradod-nexus-showcase](https://github.com/ramincsy/taradod-nexus-showcase) | [ramioo.com](https://www.ramioo.com) |
 | **Digital exchange core** | — | [digital-exchange-showcase](https://github.com/ramincsy/digital-exchange-showcase) | [exchange](https://www.ramioo.com/projects/digital-exchange) |
